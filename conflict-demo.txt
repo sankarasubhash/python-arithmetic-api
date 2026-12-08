@@ -1,1 +1,1 @@
-This line will be modified in two different branches.
+This line was modified by Developer B.
